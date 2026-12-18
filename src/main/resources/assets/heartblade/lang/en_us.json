@@ -1,0 +1,13 @@
+{
+  "item.heartblade.blood_blade": "Blade of Blood",
+  "item.heartblade.heart": "Heart",
+  "tooltip.heartblade.blade_info": "Grows sharper as you take damage",
+  "tooltip.heartblade.progress": "Blood charge: %s/%s damage",
+  "tooltip.heartblade.max_level": "Maximum power reached",
+  "tooltip.heartblade.heart_owner": "Heart of %s",
+  "tooltip.heartblade.heart_use": "Right-click to absorb",
+  "message.heartblade.sharpness_up": "Blade of Blood: Sharpness %s!",
+  "message.heartblade.heart_gained": "You absorbed a heart! Hearts: %s",
+  "message.heartblade.heart_lost": "You lost a heart. Hearts left: %s",
+  "message.heartblade.max_hearts": "You already have the maximum number of hearts"
+}

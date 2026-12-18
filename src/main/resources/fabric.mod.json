@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "heartblade",
+  "version": "${version}",
+  "name": "Heartblade",
+  "description": "Blade of Blood grows sharper as you take damage. Kill a player to make their heart drop.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.heartblade.HeartBladeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

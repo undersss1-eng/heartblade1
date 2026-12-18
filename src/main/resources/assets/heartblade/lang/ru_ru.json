@@ -1,0 +1,13 @@
+{
+  "item.heartblade.blood_blade": "Клинок Крови",
+  "item.heartblade.heart": "Сердце",
+  "tooltip.heartblade.blade_info": "Острее с каждым полученным уроном",
+  "tooltip.heartblade.progress": "Заряд крови: %s/%s урона",
+  "tooltip.heartblade.max_level": "Достигнута максимальная мощь",
+  "tooltip.heartblade.heart_owner": "Сердце игрока %s",
+  "tooltip.heartblade.heart_use": "ПКМ, чтобы поглотить",
+  "message.heartblade.sharpness_up": "Клинок Крови: Острота %s!",
+  "message.heartblade.heart_gained": "Вы поглотили сердце! Сердец: %s",
+  "message.heartblade.heart_lost": "Вы потеряли сердце. Осталось сердец: %s",
+  "message.heartblade.max_hearts": "У вас уже максимум сердец"
+}
